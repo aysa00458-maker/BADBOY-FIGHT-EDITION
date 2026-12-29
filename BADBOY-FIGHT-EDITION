@@ -1,0 +1,10 @@
+BADBOY-FIGHT-EDITION
+├── app
+│   ├── src
+│   │   └── main
+│   │       ├── AndroidManifest.xml
+│   │       └── java
+│   └── build.gradle
+├── build.gradle
+├── settings.gradle
+└── gradle.properties
